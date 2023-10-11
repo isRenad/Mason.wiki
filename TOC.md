@@ -1,7 +1,7 @@
 ### **Table of Content**
 
 * Getting Started 
-* Mason Login
+* [Mason Login](Login)
 * Mason View EHR Data 
 * Mason View Curren Diseases
 * Doctor View EHR Medical Data
