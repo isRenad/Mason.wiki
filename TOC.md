@@ -1,21 +1,21 @@
 ### **Table of Content**
 
-* Getting Started 
+* [Getting Started](Getting Started) 
 * [Mason Login](Login)
-* Mason View EHR Data 
-* Mason View Curren Diseases
-* Doctor View EHR Medical Data
-* Doctor Add Medical Data
-* Nurse View Vital Signs 
-* Nurse Add Vital Signs Data 
-* Laboratory Specialist View Laboratory Test
-* Laboratory Specialist Add Laboratory Test Data
-* Radiologist View Radiology
-* Radiologist Add Radiology Data
-* Pharmacist View Medicine 
-* Pharmacist Add Medicine Data
-* Patient Add Permission
-* Patient create EHR
-* Patient View Own EHR
-* Glossary
-* Contact Us
+* [Mason View EHR Data](View EHR Data)
+* [Mason View Curren Diseases](View Curren Diseases)
+* [Doctor View EHR Medical Data](View EHR Medical Data)
+* [Doctor Add Medical Data](Add Medical Data)
+* [Nurse View Vital Signs](View Vital Signs) 
+* [Nurse Add Vital Signs Data](Add Vital Signs Data)
+* [Laboratory Specialist View Laboratory Test](View Laboratory Test)
+* [Laboratory Specialist Add Laboratory Test Data](Add Laboratory Test Data)
+* [Radiologist View Radiology](View Radiology)
+* [Radiologist Add Radiology Data](Add Radiology Data)
+* [Pharmacist View Medicine](View Medicine)
+* [Pharmacist Add Medicine Data](Add Medicine Data)
+* [Patient Add Permission](Add Permission)
+* [Patient create EHR](create EHR)
+* [Patient View Own EHR](View Own EHR)
+* [Glossary](Glossary)
+* [Contact Us](Contact Us)
