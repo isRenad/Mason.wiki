@@ -15,7 +15,7 @@
 * [Pharmacist View Medicine](View Medicine)
 * [Pharmacist Add Medicine Data](Add Medicine Data)
 * [Patient Add Permission](Add Permission)
-* [Patient create EHR](create EHR)
+* [Patient Create EHR](Create EHR)
 * [Patient View Own EHR](View Own EHR)
 * [Glossary](Glossary)
 * [Contact Us](Contact Us)
