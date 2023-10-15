@@ -4,7 +4,7 @@
 * [Mason Login](Login)
 * [Mason View EHR Data](View-EHR-Data)
 * [Mason View Curren Diseases](View-Curren-Diseases)
-* [Doctor View EHR Medical Data](View-EHR-Medical-Data)
+* [Doctor View EHR Medical Data](How-to-View-EHR-Medical-Data)
 * [Doctor Add Medical Data](Add-Medical-Data)
 * [Nurse View Vital Signs](View-Vital-Signs) 
 * [Nurse Add Vital Signs Data](Add-Vital-Signs-Data)
