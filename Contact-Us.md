@@ -1,1 +1,1 @@
-.
+[OUR TEAM SUPPORT IS READY TO HELP](mailto:hientran@clientdiary.com?subject=Test)
