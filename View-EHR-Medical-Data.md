@@ -23,4 +23,4 @@ As a doctor using Mason, you can view patient’s medical data records. This hel
 
 The patient's medical data information is displayed on the screen
 
-_**Example**_
+**Example**
