@@ -23,4 +23,4 @@ As a doctor using Mason, you can add your patient's medical data to their EHR. T
 
 New medical data is added to the patient's EHR.
 
-_**Example**_
+**Example**
