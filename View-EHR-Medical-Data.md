@@ -1,5 +1,3 @@
-### **How to View EHR Medical Data**
-
 **Summary**  
 
 As a doctor using Mason, you can view patient’s medical data records. This helps you to retrieve EHR data successfully.
