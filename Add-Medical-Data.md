@@ -18,7 +18,10 @@ As a doctor using Mason, you can add your patient's medical data to their EHR. T
 1. Enter the patient's PNID in the search bar.
 1. Click on _**Search**_.
    * If _**patient's EHR**_ page is not loaded, the PNID is invalid.
-1. From the left of the _**patient's EHR**_ page, choose the medical data type to add to.  
+1. From the left sidebar, click _**patient's EHR**_.
+1. Select the medical data type to add to.  
+1. Fill in the medical data.
+
 **Result**  
 
 New medical data is added to the patient's EHR.
