@@ -1,6 +1,6 @@
 **Summary**  
 
-As a radiologist using Mason, you can add patient’s radiology data.
+As a radiologist using Mason, you can retrieve the patient's radiology data to view it.
 
 **Prerequisites**
 
@@ -17,10 +17,10 @@ As a radiologist using Mason, you can add patient’s radiology data.
 1. Enter the patient's PNID in the search bar.
 1. Click on _**Search**_.
    * If _**patient's EHR**_ page is not loaded, the PNID is invalid.
-1. From the left sidebar, click _**View Laboratory Test**_.
+1. From the left sidebar menu, click _**View Radiology Result**_.
 
 **Result**  
 
-The laboratory test history is displayed on the screen.
+The Radiology Result is displayed on the screen.
 
 **Example**
