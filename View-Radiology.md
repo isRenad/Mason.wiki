@@ -21,6 +21,6 @@ As a radiologist using Mason, you can retrieve the patient's radiology data to v
 
 **Result**  
 
-The Radiology Result is displayed on the screen.
+The radiology result is displayed on the screen.
 
 **Example**
