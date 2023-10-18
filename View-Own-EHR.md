@@ -5,7 +5,7 @@ As a doctor using Mason, you can view patient’s medical data records. This pro
 **Prerequisites**
 
 * Active account on Mason.
-* Valid patient PNID.
+* Valid PNID.
 
 **Steps**  
 
@@ -18,7 +18,7 @@ As a doctor using Mason, you can view patient’s medical data records. This pro
 1. click:
    * _**Diagnose**_ to access and view your diagnostic information.
    * _**Observation**_ to view the history of your appointments with doctors. 
-   * _**Medicine**_ to look at all of your medication prescription records.
+   * _**Medicine**_ to look at your medication prescription records.
    * _**Vital Signs**_  to access and view your recorded vital signs.
    * _**Radiology**_ to access and view radiological images and reports related to your medical condition.
    * _**Laboratory Test**_ to view the results and history of all your laboratory tests.
