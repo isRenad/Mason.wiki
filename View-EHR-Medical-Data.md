@@ -1,6 +1,6 @@
 **Summary**  
 
-As a doctor using Mason, you can view patient’s medical data records. This provides you with access to EHR data for usage of various purposes.
+As a doctor using Mason, you can view patient’s medical data records. This provides you with access to EHR data to use for various purposes.
 
 **Prerequisites**
 
@@ -11,7 +11,7 @@ As a doctor using Mason, you can view patient’s medical data records. This pro
 
 1. Open Mason Software.
 1. From _**Home**_ page, click _**healthcare provider login**_.
-1. Fill in your login information (email and password).
+1. Fill in your login information (Username, Email or phone number, and password).
 1. click on _**Login**_.
    * If you do not have an account, click **Create an Account**.
 1. Enter the patient's PNID in the search bar.
@@ -22,6 +22,6 @@ As a doctor using Mason, you can view patient’s medical data records. This pro
 
 **Result**  
 
-The patient's medical data record is displayed on the screen
+The patient's medical data record is displayed on the screen.
 
 **Example**
