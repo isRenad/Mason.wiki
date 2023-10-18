@@ -5,7 +5,7 @@ As a doctor using Mason, you can view patient’s medical data records. This pro
 **Prerequisites**
 
 * Active account on Mason.
-* Valid patient PNID.
+* Valid PNID.
 
 **Steps**  
 
