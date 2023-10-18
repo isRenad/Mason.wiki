@@ -1,11 +1,11 @@
 **Summary**  
 
-As a Nurse using Mason, you can check the vital signs of patients easily.
+As a Nurse using Mason, you can access and check the vital signs of patients.
 
 **Prerequisites**
 
 * Active account on Mason.
-* Valid patient PNID.
+* Valid PNID.
 
 **Steps**  
 
@@ -17,7 +17,7 @@ As a Nurse using Mason, you can check the vital signs of patients easily.
 1. Enter the patient's PNID in the search bar.
 1. Click on _**Search**_.
    * If _**patient's EHR**_ page is not loaded, the PNID is invalid.
-1. From the sidebar on the left, click _**View Medical Data**_.
+1. From the left sidebar menu, click _**View Medical Data**_.
 
 **Result**  
 
