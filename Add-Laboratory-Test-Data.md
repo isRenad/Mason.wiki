@@ -5,14 +5,14 @@ As a laboratory specialist using Mason, you can add patients' laboratory test da
 **Prerequisites**
 
 * Active account on Mason.
-* Valid patient PNID. 
+* Valid PNID. 
 * Laboratory test data.
 
 **Steps**  
 
 1. Open Mason Software.
 1. From _**Home**_ page, click _**healthcare provider login**_.
-1. Fill in your login information (email and password).
+1. Fill in your login information (Username, Email or phone number, and password).
 1. click on _**Login**_.
    * If you do not have an account, click **Create an Account**.
 1. Enter the patient's PNID in the search bar.
@@ -23,6 +23,6 @@ As a laboratory specialist using Mason, you can add patients' laboratory test da
 
 **Result**  
 
-The software submits the laboratory test data successfully.
+The patient's laboratory test data is added to their EHR.
 
 **Example**
