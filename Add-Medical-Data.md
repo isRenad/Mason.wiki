@@ -1,6 +1,6 @@
 **Summary**  
 
-As a doctor using Mason, you can add your patient's medical data to their EHR. This Makes it easy to access and modify for later use. 
+As a doctor using Mason, you can add various medical data to your patients' EHR. This Makes it easy to access and modify for later use. 
 
 **Prerequisites**
 
@@ -21,6 +21,12 @@ As a doctor using Mason, you can add your patient's medical data to their EHR. T
 1. From the left sidebar, click _**patient's EHR**_.
 1. Select the medical data type to add to.  
 1. Fill in the medical data.
+   * To add diagnostic information to the patient's EHR, click _**Diagnose**_.
+   * To add your new appointment information with the patient, click _**Observation**_. 
+   * To prescribe a medicine to the patient, click _**Medicine**_.
+   * To add the patient's vital signs, click _**Vital Signs**_.
+   * To upload radiological images and reports related to the patient medical condition, click _**Radiology**_.
+   * To add the results of the patient's laboratory test, click _**Laboratory Test**_.
 
 **Result**  
 
