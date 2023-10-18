@@ -1,11 +1,11 @@
 **Summary**  
 
-As a radiologist using Mason, you can add radiology data to a patient's EHR. This helps with easy access for later use.
+As a radiologist using Mason, you can add medication data to a patient's EHR. This helps with easy access for later use.
 
 **Prerequisites**
 
 * Active account on Mason.
-* Valid patient PNID. 
+* Valid PNID. 
 * Medicine data
 
 **Steps**  
@@ -19,10 +19,10 @@ As a radiologist using Mason, you can add radiology data to a patient's EHR. Thi
 1. Click on _**Search**_.
    * If _**patient's EHR**_ page is not loaded, the PNID is invalid.
 1. From the left sidebar menu, click _**Add Medicine Data**_.
-1. Fill in data
+1. Fill in data.
 
 **Result**  
 
-The medicine data is added and saved to the system.
+The medication data is added and saved in the system.
 
 **Example**
