@@ -19,6 +19,7 @@ As a doctor using Mason, you can view patient’s medical data records. This pro
    * If _**patient's EHR**_ page is not loaded, the PNID is invalid.
 1. From the left sidebar, click _**patient's EHR**_.
 1. Choose the medical data type to be displayed.
+   
 
 **Result**  
 
