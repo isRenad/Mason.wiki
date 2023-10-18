@@ -5,7 +5,7 @@ As a doctor using Mason, you can add your patient's medical data to their EHR. T
 **Prerequisites**
 
 * Active account on Mason.
-* Valid patient PNID.
+* Valid PNID.
 * Medical data to be added
 
 **Steps**  
