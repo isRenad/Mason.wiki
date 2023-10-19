@@ -18,5 +18,5 @@
 * [Patient Create EHR](Create-EHR)
 * [Patient View Own EHR](View-Own-EHR)
 * [Glossary](Glossary)
-* [Reference](Reference)
+* [Mason Reference Manual](Mason-Reference-Manual)
 * [Contact Us](Contact-Us)
