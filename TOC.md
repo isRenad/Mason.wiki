@@ -18,4 +18,5 @@
 * [Patient Create EHR](Create-EHR)
 * [Patient View Own EHR](View-Own-EHR)
 * [Glossary](Glossary)
+* [Reference](Reference)
 * [Contact Us](Contact-Us)
