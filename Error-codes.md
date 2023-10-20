@@ -8,14 +8,11 @@
 |Failed View EHR Data | Incorrect PNID, or the chosen category mismatches the EHR data, or the permission to view this data is not granted, also there might be a problem with your network connection.| Double check the PNID, make sure of choosing the right category and having the permission of viewing it. Resolve any network problems then refresh the page.
 |Failed View Current Disease| Incorrect PNID, or the current disease data are not Unavailable yet, also there might be a problem with your network connection.| Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the current disease data are available, Resolve any network problems then refresh the page.|
 |Failed View Medical Data| Incorrect PNID, or the medical data are not Unavailable yet, also there might be a problem with your network connection.|  Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medical data are available, Resolve any network problems then refresh the page.|
-|Failed View Medical Data| Incorrect PNID, or the medical data are not Unavailable yet, also there might be a problem with your network connection.| Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medical data are available, Resolve any network problems then refresh the page. ||
+|Failed Insert Medical Data|  also there might be a problem with your network connection.|  make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medical data are available, Resolve any network problems then refresh the page. ||
 
 
 
-|Error message: Failed Insert Medical Data|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
+
 
 
 |Error message: Failed View Vital Signs Data|
