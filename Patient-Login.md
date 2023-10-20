@@ -19,6 +19,6 @@ Patients can access their accounts at Mason by following the steps below.
 
 **Result**  
 
-The patient's home page is displayed on the screen.
+The _**patient's Home Page**_ is displayed on the screen.
 
 **Example**
