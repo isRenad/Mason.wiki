@@ -1,7 +1,6 @@
 ### **Table of Content**
 
 * [Getting Started](Getting-Started) 
-* [Mason Login](Login)
 * [Mason View EHR Data](View-EHR-Data)
 * [Mason View Curren Diseases](View-Curren-Diseases)
 * [Doctor View EHR Medical Data](View-EHR-Medical-Data)
