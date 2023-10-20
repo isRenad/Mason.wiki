@@ -9,88 +9,22 @@
 |Failed View Current Disease| Incorrect PNID, or the current disease data are not Unavailable yet, also there might be a problem with your network connection.| Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the current disease data are available, Resolve any network problems then refresh the page.|
 |Failed View Medical Data| Incorrect PNID, or the medical data are not Unavailable yet, also there might be a problem with your network connection.|  Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medical data are available, Resolve any network problems then refresh the page.|
 |Failed Insert Medical Data|  also there might be a problem with your network connection.|  make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medical data are available, Resolve any network problems then refresh the page. ||
+|Failed View Vital Signs Data|||
+|Failed Insert Vital Signs Data|||
+|Failed View Laboratory Tests Data|||
+|Failed Insert Laboratory Tests Data|||
+|Failed View Radiology Data|||
+|Failed Insert Radiology Data|||
+|Failed View Medical Data|||
+|Failed Insert Medical Data|||
+|Failed Update Permission|||
+|Invalid Patient Information|||
+|Failed View Own EHR Data|||
 
 
 
 
 
 
-|Error message: Failed View Vital Signs Data|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
 
 
-|Error message: Failed Insert Vital Signs Data|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
-
-
-
-|Error message: Failed View Laboratory Tests Data|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
-
-
-|Error message: Failed Insert Laboratory Tests Data|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
-
-
-|Error message: Failed View Radiology Data|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
-
-
-|Error message: Failed Insert Radiology Data|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
-
-
-|Error message: Failed View Medical Data|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
-
-
-|Error message: Failed Insert Medical Data|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
-
-
-|Error message: Failed Update Permission|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
-
-
-|Error message: Invalid Patient Information|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
-
-
-|Error message: User Not Found|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
-
-
-
-|Error message: |
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
-
-
-
-|Error message: Failed View Own EHR Data|
-|------------------------------|
-|Reasons:  |
-|Solutions:  |
