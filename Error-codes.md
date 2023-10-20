@@ -8,14 +8,14 @@
 |Failed View EHR Data | Incorrect PNID, or the chosen category mismatches the EHR data, or the permission to view this data is not granted, also there might be a problem with your network connection.| Double check the PNID, make sure of choosing the right category and having the permission of viewing it. Resolve any network problems then refresh the page.
 |Failed View Current Disease| Incorrect PNID, or the current disease data are not Unavailable yet, also there might be a problem with your network connection.| Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the current disease data are available, Resolve any network problems then refresh the page.|
 |Failed View Medical Data| Incorrect PNID, or the medical data are not Unavailable yet, also there might be a problem with your network connection.|  Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medical data are available, Resolve any network problems then refresh the page.|
-|Failed Insert Medical Data|  also there might be a problem with your network connection.|  make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medical data are available, Resolve any network problems then refresh the page. ||
+|Failed Insert Medical Data| There are empty information sections, or the filled data does not match the required data type, or there might be a problem with your network connection.| Fill all the required sections with the suitable data make sure there is not any extra characters, such as spaces, letters, or symbols in any section. Resolve any network problems then refresh the page. ||
 |Failed View Vital Signs Data|||
 |Failed Insert Vital Signs Data|||
 |Failed View Laboratory Tests Data|||
 |Failed Insert Laboratory Tests Data|||
 |Failed View Radiology Data|||
 |Failed Insert Radiology Data|||
-|Failed View Medical Data|||
+|Failed View Medical Data|Incorrect PNID, or the medical data are not Unavailable yet, also there might be a problem with your network connection. there might be a problem in your login.|  Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medical data are available, log out then login again and retry to view the data. Resolve any network problems then refresh the page.|
 |Failed Insert Medical Data|||
 |Failed Update Permission|||
 |Invalid Patient Information|||
