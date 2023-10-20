@@ -9,13 +9,13 @@
 |Failed View Current Disease| Incorrect PNID, or the current disease data are not Unavailable yet, also there might be a problem with your network connection.| Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the current disease data are available, Resolve any network problems then refresh the page.|
 |Failed View Medical Data| Incorrect PNID, or the medical data are not Unavailable yet, also there might be a problem with your network connection.|  Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medical data are available, Resolve any network problems then refresh the page.|
 |Failed Insert Medical Data| There are empty information sections, or the filled data does not match the required data type, or there might be a problem with your network connection.| Fill all the required sections with the suitable data make sure there is not any extra characters, such as spaces, letters, or symbols in any section. Resolve any network problems then refresh the page. ||
-|Failed View Vital Signs Data|||
+|Failed View Vital Signs Data|Incorrect PNID, or the vital signs data are not Unavailable yet, or the permission to view this data is not granted, or there might be a problem in your login.| Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure of the availability of vital signs data and having the permission of viewing it, log out then login again and retry to view the data.|
 |Failed Insert Vital Signs Data|||
 |Failed View Laboratory Tests Data|||
 |Failed Insert Laboratory Tests Data|||
 |Failed View Radiology Data|||
 |Failed Insert Radiology Data|||
-|Failed View Medicine Data|Incorrect PNID, or the medical data are not Unavailable yet, also there might be a problem with your network connection. there might be a problem in your login.|  Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medicie data are available, log out then login again and retry to view the data. Resolve any network problems then refresh the page.|
+|Failed View Medicine Data|Incorrect PNID, or the medicine data are not Unavailable yet, also there might be a problem with your network connection, or there might be a problem in your login.|  Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medicie data are available, log out then login again and retry to view the data. Resolve any network problems then refresh the page.|
 |Failed Insert Medicine Data|There are empty information sections, or the filled data does not match the required data type, or there might be a problem with your network connection.|Fill all the required sections with the suitable data make sure there is not any extra characters, such as spaces, letters, or symbols in any section. Resolve any network problems then refresh the page.|
 |Failed Update Permission|||
 |Invalid Patient Information|||
