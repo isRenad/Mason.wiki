@@ -11,7 +11,7 @@
 |Failed Insert Medical Data| There are empty information sections, or the filled data does not match the required data type, or there might be a problem with your network connection.| Fill all the required sections with the suitable data make sure there is not any extra characters, such as spaces, letters, or symbols in any section. Resolve any network problems then refresh the page. ||
 |Failed View Vital Signs Data|Incorrect PNID, or the vital signs data are not Unavailable yet, or the permission to view this data is not granted, or there might be a problem in your login.| Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure of the availability of vital signs data and having the permission of viewing it, log out then login again and retry to view the data.|
 |Failed Insert Vital Signs Data|||
-|Failed View Laboratory Tests Data|||
+|Failed View Laboratory Tests Data|Incorrect PNID, or the laboratory tests data do not exist, or the permission to view this data is not granted, or there might be a network problem.|Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure of the availability of laboratory tests data and having the permission of viewing it, refresh the page and try again.|
 |Failed Insert Laboratory Tests Data|||
 |Failed View Radiology Data|||
 |Failed Insert Radiology Data|||
