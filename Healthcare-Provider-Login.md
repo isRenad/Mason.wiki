@@ -1,10 +1,10 @@
 **Summary**  
 
-Healthcare providers can access their accounts at Mason by following the steps below.
+[Healthcare providers](Glossary) can access their accounts at Mason by following the steps below.
 
 **Prerequisites**
 
-* Job ID
+* [Job ID](Glossary)
 * Password 
 
 **Steps**  
