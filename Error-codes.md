@@ -15,10 +15,11 @@
 |Failed Insert Laboratory Tests Data|||
 |Failed View Radiology Data|||
 |Failed Insert Radiology Data|||
-|Failed View Medical Data|Incorrect PNID, or the medical data are not Unavailable yet, also there might be a problem with your network connection. there might be a problem in your login.|  Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medical data are available, log out then login again and retry to view the data. Resolve any network problems then refresh the page.|
-|Failed Insert Medical Data|||
+|Failed View Medicine Data|Incorrect PNID, or the medical data are not Unavailable yet, also there might be a problem with your network connection. there might be a problem in your login.|  Double check the PNID and make sure there is not any extra characters, such as spaces, letters, or symbols in it. Make sure that the medicie data are available, log out then login again and retry to view the data. Resolve any network problems then refresh the page.|
+|Failed Insert Medicine Data|There are empty information sections, or the filled data does not match the required data type, or there might be a problem with your network connection.|Fill all the required sections with the suitable data make sure there is not any extra characters, such as spaces, letters, or symbols in any section. Resolve any network problems then refresh the page.|
 |Failed Update Permission|||
 |Invalid Patient Information|||
+|Failed create EHR|||
 |Failed View Own EHR Data|||
 
 
