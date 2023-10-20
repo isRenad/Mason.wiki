@@ -14,7 +14,7 @@
 |Error message: Failed View EHR Data|
 |------------------------------|
 |Reasons:  Incorrect PNID, or the chosen category mismatches the EHR data, or the permission to view this data is not granted, also there might be a problem with your network connection.|
-|Solutions:  Double check the PNID. make sure of choosing the right category and having the permission of viewing it. Resolve any network problems then refresh the page.|
+|Solutions:  Double check the PNID, make sure of choosing the right category and having the permission of viewing it. Resolve any network problems then refresh the page.|
 
 
 |Error message: Failed View Current Disease|
