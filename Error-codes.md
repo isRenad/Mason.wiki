@@ -19,8 +19,8 @@
 
 |Error message: Failed View Current Disease|
 |------------------------------|
-|Reasons:  |
-|Solutions:  |
+|Reasons: Incorrect PNID, or the current disease data are not Unavailable yet, or there might be a problem with your network connection. |
+|Solutions: Double check the PNID, Make sure that the current disease data are available, Resolve any network problems then refresh the page. |
 
 
 |Error message: Failed View Medical Data|
