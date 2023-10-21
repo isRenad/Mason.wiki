@@ -4,12 +4,12 @@ As a Nurse using Mason, you can access and check the [vital signs](https://githu
 
 **Prerequisites**
 
-* Active account on Mason.
+* Active account on Mason App.
 * Valid [PNID](https://github.com/isRenad/Mason/wiki/Glossary).
 
 **Steps**  
 
-1. Open Mason Software.
+1. Open Mason App.
 1. Login to your account. [see how](healthcare-provider-login)
 1. Enter the patient's [PNID](https://github.com/isRenad/Mason/wiki/Glossary) in the search bar.
 1. Press key _**Enter**_ or click on **[ 🔍 ]** icon.
