@@ -11,7 +11,7 @@
 - [Contact Support](https://github.com/isRenad/Mason/wiki/Contact-Us) if you continue to experience issues.
 
 ***
-**ISSUE:** Cannot Log In as a [Health Care Provider](https://github.com/isRenad/Mason/wiki/Glossary)
+**ISSUE:** Cannot Log In as a [HealthCare Provider](https://github.com/isRenad/Mason/wiki/Glossary)
 - Verify that you're using the correct job ID and password registered with the Ministry of Health.
 - If the issue persists, contact your administrator or support.
 
