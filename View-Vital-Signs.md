@@ -31,4 +31,4 @@ To View a patient's [vital signs](https://github.com/isRenad/Mason/wiki/Glossary
 
 <img width="700" alt="Nurse View Vital Signs Page" src="https://github.com/isRenad/Mason/assets/143922952/33355efe-5470-404b-840e-6c617ed7c74e">
 
-* **3.**  _**View[ Vital Signs](https://github.com/isRenad/Mason/wiki/Glossary)**_ **–** Click on this button, the vital signs are displayed on the screen
+* **3.**  _**View Vital Signs**_ **–** Click on this button, the [vital signs](https://github.com/isRenad/Mason/wiki/Glossary) are displayed on the screen
