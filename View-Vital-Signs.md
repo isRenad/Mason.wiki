@@ -21,3 +21,9 @@ As a Nurse using Mason, you can access and check the vital signs of patients by 
 The patient's vital signs data is displayed on the screen.
 
 **Example**
+
+To View a patient's vital signs:
+
+<img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
+
+<img width="700" alt="Nurse View Vital Signs Page" src="https://github.com/isRenad/Mason/assets/143922952/33355efe-5470-404b-840e-6c617ed7c74e">
