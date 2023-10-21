@@ -18,13 +18,6 @@ We value your feedback! If you have suggestions or ideas for improvement, please
 
 - *Email:* [feedback@masonapp.com](mailto:feedback@masonapp.com)
 
-### Social Media:
-
-Stay connected and up-to-date with Mason on our social media channels:
-
-- [Facebook](https://www.facebook.com/MasonHealthTech)
-- [Twitter](https://twitter.com/MasonHealthTech)
-- [LinkedIn](https://www.linkedin.com/company/masonhealthtech)
 
 ### Support Hours:
 
