@@ -1,6 +1,20 @@
-_WELCOME TO MASON_
+**MASON**
 
-_THE LEADING BLOCKCHAIN TECHNOLOGY REVOLUTIONIZING HEALTHCARE DATA MANAGEMENT IN SAUDI ARABIA_
+
+**Summary**
+
+ Saudi healthcare software using blockchain for secure medical data sharing between hospitals, enhancing data security and patient/provider experiences.
+
+
+**Detailed Overview:**
+
+<img width="553" alt="overview" src="https://github.com/isRenad/Mason/assets/120422571/b3da654c-684e-4b0b-9e1c-15ec122cd800">
+
+
+
+
+
+**Example**
 
 ![fe1c19924b73cc53697961deee60d585.png](https://imgtr.ee/images/2023/10/11/fe1c19924b73cc53697961deee60d585.png)
 
