@@ -21,3 +21,12 @@
 The _**Search for Patient**_ page is displayed on the screen.
 
 **Example**
+
+
+<img width="700" alt="Mason start Page" src="https://github.com/isRenad/Mason/assets/143922952/0da2e3c7-ef1d-4dfa-a45a-825a6816fec3">
+
+
+<img width="700" alt="Healthcare Provider Log in" src="https://github.com/isRenad/Mason/assets/143922952/c64fb1eb-3b4f-4d3f-8b7b-8698209d65bc">
+
+
+<img width="700" alt="Patient Search Page" src="https://github.com/isRenad/Mason/assets/143922952/2e0a2159-3162-46c0-ae26-b4dd6389060f">
