@@ -25,7 +25,7 @@ First-time patient users of Mason can create an account by following the steps b
    * Under the _**Email**_ section, enter your email address.
    * Under the _**Phone Number**_ section, enter your phone number.
    * Under the _**Password**_ section, create a strong and secure password for your account.
-   * Under the _**Blood Type**_ section, click _**Choose option**_ or **[ ᐁ ]** icon then select a type from the list.
+   * Under the [_**Blood Type**_](Glossary) section, click _**Choose option**_ or **[ ᐁ ]** icon then select a type from the list.
    * Under the _**Religion**_ section, click **[ ᐁ ]** icon then select a religion from the list.
    * Under the _**Address**_ section, enter your residential address.
 1. Click on the _**Create Account**_ button.
@@ -64,12 +64,12 @@ style="width:100%;">
 
 <img width="700" alt="Patient Create an Account (EHR)" src="https://github.com/isRenad/Mason/assets/143922952/ee4a3c7a-7678-4146-abbe-5af85ffe81f4">
 
-*  **3.** _**National ID Number**_ **–** Enter your National ID Number in this field.
-*  **4.** _**Birthdate**_ **–** Fill in your Birthdate in this section.
-*  **5.** _**Email**_ **–** Write your Email in this fiels.
-*  **6.** _**Birthdate**_ **–** Entre your birthdate in this section.
+*  **3.** [_**National ID Number**_](Glossary) **–** Enter your National ID Number.
+*  **4.** _**Birthdate**_ **–** Fill in your Birthdate.
+*  **5.** _**Email**_ **–** Write your Email.
+*  **6.** _**Phone Number**_ **–** Enter phone number.
 *  **7.** _**Password**_ **–** Write your password in this field.
-*  **8.** _**Address**_ **–** Fill in your Address details in this field..
-*  **9.** _**Blood Type**_ **–** Choose your blood type from this list.
-*  **10.** _**Religion**_ **–** Select your religion from this list.
+*  **8.** _**Address**_ **–** Fill in your Address details in this field.
+*  **9.** [_**Blood Type**_](Glossary) **–** Choose your blood type from this list.
+*  **10.** _**Religion**_ **–** Select your religion from the list.
 *  **11.** _**Create account**_ **–** Click the "Create Account" button to complete the registration process.
