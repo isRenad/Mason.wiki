@@ -1,21 +1,21 @@
 **Summary**  
 
-As a Nurse using Mason, you can add patients' vital signs data to their EHR. This helps for easy access in the future.
+As a Nurse using Mason, you can add patients' [vital signs](https://github.com/isRenad/Mason/wiki/Glossary) data to their [EHR](https://github.com/isRenad/Mason/wiki/Glossary). This helps for easy access in the future.
 
 **Prerequisites**
 
 * Active account on Mason.
-* Valid PNID.
+* Valid [PNID](https://github.com/isRenad/Mason/wiki/Glossary).
 * The [vital signs](Glossary) data 
 
 **Steps**  
 
 1. Open Mason Software.
 1. Login to your account. [see how](healthcare-provider-login)
-1. Enter the PNID in the search bar.
+1. Enter the [PNID](https://github.com/isRenad/Mason/wiki/Glossary) in the search bar.
 1. Press _**Enter**_ key or click on **[ 🔍 ]** icon.
-   * If a _**patient not found**_ message appears, the PNID is invalid. [see more](Error-Codes)
-1. From the left sidebar, click _**Add Vital Signs**_.
+   * If a _**patient not found**_ message appears, the [PNID](https://github.com/isRenad/Mason/wiki/Glossary) is invalid. [see more](Error-Codes)
+1. From the left sidebar, click _**Add [Vital Signs](https://github.com/isRenad/Mason/wiki/Glossary)**_.
 1. Fill in the data.
    * Under _**Length**_ section, enter the height of the patient in cm.
    * Under _**weight**_ section, enter the weight of the patient in Kg.
@@ -39,8 +39,8 @@ To add the vital signs of a patient to their EHR:
 <img width="700" alt="Patient Add Vital Signs Page" src="https://github.com/isRenad/Mason/assets/143922952/c7e5a3a5-a089-450b-b588-9c2ce02f64bb">
 
 * **3.**  _**Add Vital Signs**_ **–** Click on this button.
-* **4.**  _**Length**_ **–** write the patient's length in the section.
-* **5.**  _**Weighet**_ **–** write the patient's weighet in the section.
-* **6.**  _**Blood Pressure**_ **–** write the patient's blood pressure in the section.
-* **7.**  _**Body Tempreture**_ **–** write the patient's body tempreture in the section.
-* **8.**  _**Add**_ **–** Click this button.
+* **4.**  _**Length**_ **–** write here the patient's length in cm.
+* **5.**  _**Weighet**_ **–** write here the patient's weighet in kg.
+* **6.**  _**Blood Pressure**_ **–** write here the patient's blood pressure reading in mmHg.
+* **7.**  _**Body Tempreture**_ **–** write here the patient's body tempreture in Degrees Celsius (°C).
+* **8.**  _**Add**_ **–** Click this button, then the vital signs data will be added.
