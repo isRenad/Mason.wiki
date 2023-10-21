@@ -1,25 +1,26 @@
 **Summary**  
 
-As a Nurse using Mason, you can add patients' vital signs data to their EHR. This helps for easy access and modification in the future.
+As a Nurse using Mason, you can add patients' vital signs data to their EHR. This helps for easy access in the future.
 
 **Prerequisites**
 
 * Active account on Mason.
 * Valid PNID.
-* The vital signs data 
+* The [vital signs](Glossary) data 
 
 **Steps**  
 
 1. Open Mason Software.
-1. From _**Home**_ page, click _**healthcare provider login**_.
-1. Fill in your login information (Username, Email or phone number, and password).
-1. click on _**Login**_.
-   * If you do not have an account, click **Create an Account**.
-1. Enter the patient's PNID in the search bar.
-1. Click on _**Search**_.
-   * If _**patient's EHR**_ page is not loaded, the PNID is invalid.
-1. From the left sidebar menu, click _**Add Vital Signs**_.
+1. Login to your account. [see how](healthcare-provider-login)
+1. Enter the PNID in the search bar.
+1. Press _**Enter**_ key or click on **[ 🔍 ]** icon.
+   * If a _**patient not found**_ message appears, the PNID is invalid. [see more](Error-Codes)
+1. From the left sidebar, click _**Add Vital Signs**_.
 1. Fill in the data.
+   * Under _**Length**_ section, enter the height of the patient in cm.
+   * Under _**weight**_ section, enter the weight of the patient in Kg.
+   * Under _**Blood Pressure**_ section, enter the blood pressure reading of the patient in mmHg.
+   * Under _**Body Temperature**_ section, enter the temperature of the patient in degrees Celsius (°C).
 
 **Result**  
 
