@@ -35,8 +35,9 @@ To view the history and details of your appointments with doctors:
 <img width="700" alt="Patient Observation Page" src="https://github.com/isRenad/Mason/assets/143922952/d868e758-04c8-4cea-8564-45dd37a6ed19">
 
 * **2.** _**Observation**_ **–** Select observation from the list.
-* **3.** **[ ᐁ ]** **–** Click this icon to view the details>
+* **3.** **[ ᐁ ]** **–** Click this icon to view the details.
 
 
 <img width="700" alt="Patient Observation Page Detailed View" src="https://github.com/isRenad/Mason/assets/143922952/d48a5101-144c-469d-9406-d7e6247cb71e">
+
 * **4.** **–** this is the EHR page details.
