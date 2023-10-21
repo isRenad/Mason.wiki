@@ -28,4 +28,8 @@ To view the medication data history of a patient:
 <img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
 
 
+* **1.**  _**[PNID](https://github.com/isRenad/Mason/wiki/Glossary) example**_ **–** write the patient [national ID number](https://github.com/isRenad/Mason/wiki/Glossary) in this search bar.
+* **2.**  **[ 🔍 ]** **–** Click on the search icon.
+
+
 <img width="700" alt="View medicine data" src="https://github.com/isRenad/Mason/assets/143922952/06ca7868-ef1a-4f2c-9afc-ca3a66456efc">
