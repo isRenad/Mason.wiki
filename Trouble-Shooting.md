@@ -3,7 +3,7 @@
 ***
 
 
-**Issue:** Unable to Create an Account
+**ISSUE:** Unable to Create an Account
 
 
 - Ensure that the data you entered matches your information in the government database.
@@ -11,6 +11,12 @@
 - [Contact Support](https://github.com/isRenad/Mason/wiki/Contact-Us) if you continue to experience issues.
 
 ***
-**Issue:** Cannot Log In as a 
+**ISSUE:** Cannot Log In as a [Health Care Provider](https://github.com/isRenad/Mason/wiki/Glossary)
 - Verify that you're using the correct job ID and password registered with the Ministry of Health.
 - If the issue persists, contact your administrator or support.
+
+***
+**ISSUE:** Unable Search for a Patient
+- Make sure you're entering the correct patient national ID.
+- If you receive an error message, confirm the accuracy of the ID and try again.
+- Reach out to [Support ](https://github.com/isRenad/Mason/wiki/Contact-Us) if the problem continues
