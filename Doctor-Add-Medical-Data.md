@@ -3,13 +3,13 @@
 As a doctor using Mason, you can add various medical data types to your patients' [EHR](https://github.com/isRenad/Mason/wiki/Glossary). This Makes it easy to access for later use. 
 **Prerequisites**
 
-* Active account on Mason.
+* Active account on Mason App.
 * Valid [PNID](https://github.com/isRenad/Mason/wiki/Glossary).
 * Medical data to be added
 
 **Steps**  
 
-1. Open Mason Software.
+1. Open Mason App.
 1. Login to your account. [see how](healthcare-provider-login)
 1. Enter the [PNID](https://github.com/isRenad/Mason/wiki/Glossary) in the search bar.
 1. Press _**Enter**_ key or click on **[ 🔍 ]** icon.
