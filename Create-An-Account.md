@@ -56,6 +56,20 @@ style="width:100%;">
 
 <img width="700" alt="Mason First Page" src="https://github.com/isRenad/Mason/assets/143922952/161e286a-6b5f-4020-9472-2e478b6dc7c5">
 
+* **1.**  From the _**Home**_ page, click _**Patient Login**_.
+
 <img width="700" alt="Patient Login Page" src="https://github.com/isRenad/Mason/assets/143922952/0ec198ad-d861-4e9a-8dcd-2479f892ef5a">
 
+* **2.**  Click _**Create account**_ button.
+
 <img width="700" alt="Patient Create an Account (EHR)" src="https://github.com/isRenad/Mason/assets/143922952/ee4a3c7a-7678-4146-abbe-5af85ffe81f4">
+
+*  **3.** In this section write your _**National ID Number**_.
+*  **4.** In this section write your _**Birthdate**_.
+*  **5.** In this section write your _**Email**_.
+*  **6.** In this section write your _**Birthdate**_.
+*  **7.** In this section write your _**Password**_.
+*  **8.** In this section write your _**Address**_.
+*  **9.** In this section write your _**Blood Type**_.
+*  **10.** In this section write your _**Religion**_.
+*  **11.** Click _**Create account**_.
