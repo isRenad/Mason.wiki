@@ -15,7 +15,7 @@ Patients can access their accounts at Mason by following the steps below.
 1. Under the _**Password**_ section, enter your account's password.
 1. Click _**Login.**_
    * If you forgot your password, click _**Forgot password?**_.
-   * If you do not have an account, click _**Create account**_.
+   * If you do not have an account, click _**Create account**_ [see how](Patient-Create-EHR).
 
 **Result**  
 
