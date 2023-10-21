@@ -6,13 +6,13 @@ First-time patient users of Mason can create an account by following the steps b
 
 * Personal Information:
    * [National ID number](Glossary).
-   * Birthdate.
+   * Birthdate (dd/mm/yyyy).
    * Active email.
    * Valid phone Number (10 numbers long and starts with 05)
    * Password.
    * [Blood type](Glossary). 
-   * Religion 
-   * Address of residence
+   * Religion.
+   * Address of residence (City, District, Street Number, House Number)
 
 **Steps**
 
@@ -33,7 +33,7 @@ First-time patient users of Mason can create an account by following the steps b
 
 **Result**
 
-A patient Mason account with an associated EHR is created. 
+A patient account at Mason with an associated EHR is created. 
 
 
 
