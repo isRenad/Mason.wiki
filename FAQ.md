@@ -38,3 +38,13 @@
 ***
 **I'm a healthcare provider, and I can't access certain patient data. Why am I getting this error?**
 >  Your access permissions may be limited, preventing you from accessing specific data. Contact your system administrator or the [Support ](https://github.com/isRenad/Mason/wiki/Contact-Us)team to review and update your permissions.
+
+
+
+***
+**What should I do if I encounter an error message while using Mason?**
+> If you encounter an error message, take note of the message content and contact Mason's [Support ](https://github.com/isRenad/Mason/wiki/Contact-Us)team. this will assist in resolving the issue.
+
+***
+**What types of healthcare providers can access patient records in the Mason app?**
+> Various healthcare providers, including doctors, nurses, pharmacists, laboratory specialists, and radiologists, can access and update patient records based on their respective roles and permissions.
