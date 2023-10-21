@@ -14,15 +14,15 @@ As a doctor using Mason, you can add various medical data types to your patients
 1. Login to your account. [see how](healthcare-provider-login)
 1. Enter the [PNID](https://github.com/isRenad/Mason/wiki/Glossary) in the search bar.
 1. Press _**Enter**_ key or click on **[ 🔍 ]** icon.
-   * If a _**patient not found**_ message appears, the PNID is invalid. [see more](Error-Codes)
+   * If a _**patient not found**_ message appears, the [PNID](https://github.com/isRenad/Mason/wiki/Glossary) is invalid. [see more](Error-Codes)
 1. From the left sidebar, click _**Add Medical Data**_.
 1. Select the medical data type from the list. 
-   * To add diagnostic information to the patient's EHR, click _**Diagnose**_.
-   * To add your appointment information with the patient, click _**Observation**_. 
+   * To add [diagnostic](https://github.com/isRenad/Mason/wiki/Glossary) information to the patient's [EHR](https://github.com/isRenad/Mason/wiki/Glossary), click _**[Diagnose](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To add your appointment information with the patient, click _**[Observation](https://github.com/isRenad/Mason/wiki/Glossary)**_. 
    * To request prescribing a medicine to the patient, click _**Medicine**_.
-   * To request adding the patient's vital signs, click _**Vital Signs**_.
-   * To request uploading radiological images and reports related to the patient medical condition, click _**Radiology**_.
-   * To request adding the results of the patient's laboratory tests, click _**Laboratory Test**_. 
+   * To request adding the patient's [vital signs](https://github.com/isRenad/Mason/wiki/Glossary), click _**[Vital Signs](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To request uploading [radiological](https://github.com/isRenad/Mason/wiki/Glossary) images and reports related to the patient medical condition, click _**[Radiology](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To request adding the results of the patient's [laboratory tests](https://github.com/isRenad/Mason/wiki/Glossary), click _**[Laboratory Test](https://github.com/isRenad/Mason/wiki/Glossary)**_. 
 1. Fill in the medical data.
 
 You can also look at the below infographic for a clearer understanding of the steps needed to perform the actions.
@@ -32,11 +32,11 @@ You can also look at the below infographic for a clearer understanding of the st
 
 **Result**  
 
-New medical data is added to the patient's EHR.
+New medical data is added to the patient's [EHR](https://github.com/isRenad/Mason/wiki/Glossary).
 
 **Example**
 
-To add a radiology request:
+To add a [radiology](https://github.com/isRenad/Mason/wiki/Glossary) request:
 
 <img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
 
