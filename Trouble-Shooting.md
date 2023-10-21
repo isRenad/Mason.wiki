@@ -1,4 +1,4 @@
-Welcome to Mason's Troubleshooting Page,
+Welcome to Mason's **"Troubleshooting Guide"**,
 Discover Solutions for Common Software Issues.
 ***
 
