@@ -54,5 +54,8 @@ style="width:100%;">
 
 2) You can also follow the visual example.
 
+<img width="700" alt="Mason First Page" src="https://github.com/isRenad/Mason/assets/143922952/161e286a-6b5f-4020-9472-2e478b6dc7c5">
 
+<img width="700" alt="Patient Login Page" src="https://github.com/isRenad/Mason/assets/143922952/0ec198ad-d861-4e9a-8dcd-2479f892ef5a">
 
+<img width="700" alt="Patient Create an Account (EHR)" src="https://github.com/isRenad/Mason/assets/143922952/ee4a3c7a-7678-4146-abbe-5af85ffe81f4">
