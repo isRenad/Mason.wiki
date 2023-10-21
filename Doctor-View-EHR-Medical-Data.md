@@ -12,8 +12,8 @@ As a doctor using Mason, you can view patient’s medical data records. This pro
 1. Open Mason Software.
 1. Login to your account. [see how](healthcare-provider-login)
 1. Enter the patient's PNID in the search bar.
-1. Press _**Enter**_ key or click on **[ 🔍 ]** icon.
-   * If a _**patient not found**_ message appears, the PNID is invalid.
+1. Press key _**Enter**_ or click on **[ 🔍 ]** icon.
+   * If a _**patient not found**_ message appears, the PNID is invalid. [see more]()
 1. From the left sidebar, click _**View Medical Data**_.
 1. Select a medical data type from the list.
    * To access and view a patient's diagnostic information, click _**Diagnose**_.
