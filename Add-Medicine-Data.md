@@ -21,7 +21,7 @@ As a pharmacist using Mason, you can admit requested medication data to a patien
 
 **Result**  
 
-The medication data is added to the patient's EHR.
+The medication data is added to the patient's [EHR](https://github.com/isRenad/Mason/wiki/Glossary).
 
 **Example**
 
