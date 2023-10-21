@@ -1,4 +1,4 @@
-**_Welcome to Mason Glossary. This resource provides clear and concise definitions of terms used in Mason. It's designed to help understand the specific language and concepts related to the use of it. The glossary is organized alphabetically for easy reference. Explore this glossary to enhance understanding_**
+Welcome to **Mason Glossary**. This resource provides clear and concise definitions of terms used in Mason. It's designed to help understand the specific language and concepts related to the use of it. The glossary is organized alphabetically for easy reference. Explore this glossary to enhance understanding
 
 
 
