@@ -72,4 +72,4 @@ style="width:100%;">
 *  **8.** _**Address**_ **–** Fill in your Address details in this field.
 *  **9.** [_**Blood Type**_](Glossary) **–** Choose your blood type from this list.
 *  **10.** _**Religion**_ **–** Select your religion from the list.
-*  **11.** _**Create account**_ **–** Click the _**"Create Account"**_ button to complete the registration process.
+*  **11.** _**Create account**_ **–** Click the "Create Account" button to complete the registration process.
