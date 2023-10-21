@@ -42,4 +42,4 @@ To view the medication history related to a patient:
 
 <img width="700" alt="Patient Medication Data Page" src="https://github.com/isRenad/Mason/assets/143922952/a171d334-a80e-4a6c-989b-35056277000e">
 
-* **4.**  _**Medicine**_ **–** Click this button, the medicine data details appear on the screan.
+* **4.**  _**Medicine**_ **–** Click this button, the medicine data details appear on the screen.
