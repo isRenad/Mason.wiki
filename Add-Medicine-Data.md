@@ -29,4 +29,9 @@ To admit and add medicine data to a patient's EHR:
 
 <img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
 
+
+* **1.**  _**[PNID](https://github.com/isRenad/Mason/wiki/Glossary) example**_ **–** write the patient [national ID number](https://github.com/isRenad/Mason/wiki/Glossary) in this search bar.
+* **2.**  **[ 🔍 ]** **–** Click on the search icon.
+
+
 <img width="700" alt="Add medicine page" src="https://github.com/isRenad/Mason/assets/143922952/9bb03dd2-ab75-4c03-bc84-de9ee1a18e7d">
