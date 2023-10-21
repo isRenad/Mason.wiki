@@ -30,3 +30,10 @@ As a doctor using Mason, you can add various medical data types to your patients
 New medical data is added to the patient's EHR.
 
 **Example**
+
+To add a radiology request:
+
+<img width="700" alt="Add Radiology page" src="https://github.com/isRenad/Mason/assets/143922952/45bcd35a-a431-4961-a27b-5ee31a0afe3d">
+
+
+<img width="700" alt="Add Radiology Page" src="https://github.com/isRenad/Mason/assets/143922952/7b2eda11-9db8-4c53-98f4-605ebc7f7027">
