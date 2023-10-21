@@ -64,12 +64,12 @@ style="width:100%;">
 
 <img width="700" alt="Patient Create an Account (EHR)" src="https://github.com/isRenad/Mason/assets/143922952/ee4a3c7a-7678-4146-abbe-5af85ffe81f4">
 
-*  **3.** In this section write your _**National ID Number**_.
-*  **4.** In this section write your _**Birthdate**_.
-*  **5.** In this section write your _**Email**_.
-*  **6.** In this section write your _**Birthdate**_.
-*  **7.** In this section write your _**Password**_.
-*  **8.** In this section write your _**Address**_.
-*  **9.** In this section write your _**Blood Type**_.
-*  **10.** In this section write your _**Religion**_.
-*  **11.** Click _**Create account**_.
+*  **3.** _**National ID Number**_ **–** Enter your National ID Number in this field.
+*  **4.** _**Birthdate**_ **–** Fill in your Birthdate in this section.
+*  **5.** _**Email**_ **–** Write your Email in this fiels.
+*  **6.** _**Birthdate**_ **–** Entre your birthdate in this section.
+*  **7.** _**Password**_ **–** Write your password in this field.
+*  **8.** _**Address**_ **–** Fill in your Address details in this field..
+*  **9.** _**Blood Type**_ **–** Choose your blood type from this list.
+*  **10.** _**Religion**_ **–** Select your religion from this list.
+*  **11.** _**Create account**_ **–** Click the "Create Account" button to complete the registration process.
