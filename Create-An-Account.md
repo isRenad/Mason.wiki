@@ -33,7 +33,7 @@ First-time patient users of Mason can create an account by following the steps b
 
 **Result**
 
-A patient account at Mason with an associated EHR is created and the patient _**Home**_ page is displayed on the screen.
+A patient account at Mason with an associated [EHR](https://github.com/isRenad/Mason/wiki/Glossary) is created and the patient _**Home**_ page is displayed on the screen.
 
 
 
