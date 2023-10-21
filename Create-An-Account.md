@@ -1,41 +1,46 @@
 **Summary**  
 
-Patients Can Create an account in Mason by following simple steps 
+First-time patient users of Mason can create an account by following the steps below. This creates an EHR for each user to access their medical data across Saudi hospitals.
+
+**prerequisites**
+
+* Personal Information:
+   * [National ID number](Glossary).
+   * Birthdate.
+   * Active email.
+   * Valid phone Number (10 numbers long and starts with 05)
+   * Password.
+   * [Blood type](Glossary). 
+   * Religion 
+   * Address of residence
 
 **Steps**
 
-1.  Open the Mason app on your device.
-
-1. In [National ID Number](https://github.com/isRenad/Mason/wiki/Glossary) section, enter your national ID.
-
-1. In the "Birth Date" section, enter your birth date.
-
-
-1. In the "Email" section, enter your email address.
-
-1. In the Phone Number section, enter your phone number, making sure it starts with zero and the following five digits.
-
-1. In the Password section, create a strong and secure password for your account.
-
-1. In the Address section, enter your address in the format of city and street.
-
-1. In the Blood Type section, choose your blood type from the available options.
-
-1. In the Religion section, select your religion from the provided choices.
-
-1. Click on the Create Account button.
+1. Open the Mason software on your device.
+1. From the _**Home**_ page, click _**Patient Login**_.
+1. Click _**Create account**_ button.
+1. Fill in your personal information.
+   * Under [_**National ID Number**_](Glossary) section, enter your national ID number.
+   * Under the _**Birth Date**_ section, enter your birth date.
+   * Under the _**Email**_ section, enter your email address.
+   * Under the _**Phone Number**_ section, enter your phone number.
+   * Under the _**Password**_ section, create a strong and secure password for your account then confirm it.
+   * Under the _**Blood Type**_ section, click _**Choose option**_ or **[ ᐁ ]** icon then select a type from the list.
+   * Under the _**Religion**_ section, click **[ ᐁ ]** icon then select a religion from the list.
+   * Under the _**Address**_ section, enter your residential address.
+1. Click on the _**Create Account**_ button.
 
 
 **Result**
 
-A Mason Account is created with the data provided 
+A patient Mason account with an associated EHR is created. 
 
 
 
 **Example**
 
 
-See the Video Below for a clear Tutorial Example 
+1) You can see the video below for a clear audio-visual tutorial example.
 
 <div align="left">
 <a href="<div align="left">
@@ -45,5 +50,8 @@ style="width:100%;">
 </a>
 </div>
 
+***
+
+2) You can follow the visual example.
 
 
