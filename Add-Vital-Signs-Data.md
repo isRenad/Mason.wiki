@@ -32,5 +32,15 @@ To add the vital signs of a patient to their EHR:
 
 <img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
 
+* **1.**  _**[PNID](https://github.com/isRenad/Mason/wiki/Glossary) example**_ **–** write the patient [national ID number](https://github.com/isRenad/Mason/wiki/Glossary) in this search bar.
+* **2.**  **[ 🔍 ]** **–** Click on the search icon.
+
 
 <img width="700" alt="Patient Add Vital Signs Page" src="https://github.com/isRenad/Mason/assets/143922952/c7e5a3a5-a089-450b-b588-9c2ce02f64bb">
+
+* **3.**  _**Add Vital Signs**_ **–** Click on this button.
+* **4.**  _**Length**_ **–** write the patient's length in the section.
+* **5.**  _**Weighet**_ **–** write the patient's weighet in the section.
+* **6.**  _**Blood Pressure**_ **–** write the patient's blood pressure in the section.
+* **7.**  _**Body Tempreture**_ **–** write the patient's body tempreture in the section.
+* **8.**  _**Add**_ **–** Click this button.
