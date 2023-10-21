@@ -37,6 +37,8 @@ To view the laboratory test result of a patient:
 
 <img width="700" alt="Vies laboratory results" src="https://github.com/isRenad/Mason/assets/143922952/91c2482e-aa5f-4f10-a287-9b018ba21b7f">
 
+* **4.** **[ ᐁ ]** **–** Click on this icon.
+
 <img width="700" alt="Detailed view of laboratory test results" src="https://github.com/isRenad/Mason/assets/143922952/45e0596b-24e5-45b3-8bc8-4831d379423e">
 
 * Now all the laboratory data are displayed on the screen.
