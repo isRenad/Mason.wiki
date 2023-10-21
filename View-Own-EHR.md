@@ -30,7 +30,7 @@ To view the history and details of your appointments with doctors:
 
 <img width="700" alt="Patient Home Page" src="https://github.com/isRenad/Mason/assets/143922952/68b44b20-fe0f-4774-a479-98695bb7369c">
 
-* **1.** _**Patient [EHR](Glossary)**_ **–** click Oatient EHR.
+* **1.** _**Patient [EHR](Glossary)**_ **–** click patient EHR.
 
 <img width="700" alt="Patient Observation Page" src="https://github.com/isRenad/Mason/assets/143922952/d868e758-04c8-4cea-8564-45dd37a6ed19">
 
