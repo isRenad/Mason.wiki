@@ -1,4 +1,4 @@
-**Welcome to Mason's Frequently Asked Questions (FAQ) .This is a comprehensive resource to address common queries and concerns that users, whether they are patients or healthcare providers, might encounter while using Mason**
+Welcome to Mason's **"Frequently Asked Questions (FAQ) Guide"** .A comprehensive resource to address common queries and concerns that users, whether they are patients or healthcare providers, might encounter while using Mason
 
 
 
