@@ -41,5 +41,4 @@ To radiology data to radiology requests:
 <img width="700" alt="Add Radiology" src="https://github.com/isRenad/Mason/assets/143922952/26cc518e-87c2-454d-a3ee-99b16035552c">
 
 * **3.**  _**Add Radiology Data**_ **–** Click on this button.
-* **4.**  _**Add Radiology Data**_ **–** Click on this button.
-
+* **4.**  _**State**_ **–**In this field, select **accept** if the radiology is accepted, select **reject** if the radiology is rejected, the selected box looks as shown **&#9745;** . 
