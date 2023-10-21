@@ -15,5 +15,26 @@
 
 
 ***
+
+
+
+***
 **What should I do if I encounter technical issues or the app is running slowly?**
 > If you experience technical problems, try refreshing your browser, clearing cache and cookies, and ensuring a stable internet connection. If issues persist, contact [Support ](https://github.com/isRenad/Mason/wiki/Contact-Us).
+
+
+***
+
+**What should I do if I suspect a security breach or unauthorized access to my account?**
+> If you suspect a security breach, change your password immediately and contact [Support ](https://github.com/isRenad/Mason/wiki/Contact-Us)team to report the incident. Mason's Team takes security concerns seriously and will investigate promptly.
+
+
+***
+
+**I'm a healthcare provider, and the Mason application is not functioning as expected. What steps should I take to identify and fix the problem?**
+> If you experience system-wide issues, first check your internet connection and browser. If the issue persists, clear your browser cache and cookies. If the problem still isn't resolved, reach out to your IT support team or contact the support team for further assistance.
+
+
+***
+**I'm a healthcare provider, and I can't access certain patient data. Why am I getting this error?**
+>  Your access permissions may be limited, preventing you from accessing specific data. Contact your system administrator or the [Support ](https://github.com/isRenad/Mason/wiki/Contact-Us)team to review and update your permissions.
