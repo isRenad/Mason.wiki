@@ -30,8 +30,12 @@ To view the history and details of your appointments with doctors:
 
 <img width="700" alt="Patient Home Page" src="https://github.com/isRenad/Mason/assets/143922952/68b44b20-fe0f-4774-a479-98695bb7369c">
 
+1. Click _**Patient [EHR](Glossary)**_
 
 <img width="700" alt="Patient Observation Page" src="https://github.com/isRenad/Mason/assets/143922952/d868e758-04c8-4cea-8564-45dd37a6ed19">
+
+2. Select _**Observation**_ from the list
+3. Click the **[ ]** icon to view the details
 
 
 <img width="700" alt="Patient Observation Page Detailed View" src="https://github.com/isRenad/Mason/assets/143922952/d48a5101-144c-469d-9406-d7e6247cb71e">
