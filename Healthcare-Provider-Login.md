@@ -35,4 +35,4 @@ The _**Search for Patient**_ page is displayed on the screen.
 
 <img width="700" alt="Patient Search Page" src="https://github.com/isRenad/Mason/assets/143922952/2e0a2159-3162-46c0-ae26-b4dd6389060f">
 
-* **4.** **–** This is your home page.
+* **4.** **–** You Logged in and the _**Search for Patient**_ page is displayed.
