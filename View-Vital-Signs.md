@@ -1,6 +1,6 @@
 **Summary**  
 
-As a Nurse using Mason, you can access and check the vital signs of patients.
+As a Nurse using Mason, you can access and check the vital signs of patients by following the steps below.
 
 **Prerequisites**
 
