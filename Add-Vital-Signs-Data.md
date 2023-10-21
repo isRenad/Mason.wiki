@@ -27,3 +27,6 @@ As a Nurse using Mason, you can add patients' vital signs data to their EHR. Thi
 The patient's vital signs data is added to their EHR.
 
 **Example**
+
+To add the vital signs of a patient to their EHR:
+
