@@ -1,5 +1,5 @@
-**Welcome to Mason's Troubleshooting Page,**
-**Discover Solutions for Common Software Issues.**
+Welcome to Mason's Troubleshooting Page,
+Discover Solutions for Common Software Issues.
 ***
 
 
