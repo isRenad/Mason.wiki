@@ -15,7 +15,7 @@ As a radiologist using Mason, you can retrieve the patient's radiology data to v
 1. Press key _**Enter**_ or click on **[ 🔍 ]** icon.
    * If a _**patient not found**_ message appears, the PNID is invalid. [see more](Error-Codes)
 1. From the left sidebar, click _**View Radiology Result**_.
-1. From _**View Radiology Results**_ page, select a result from the list or search results by dates.
+1. From _**View Radiology Results**_ page, select a result from the list or search results by their dates.
 
 **Result**  
 
