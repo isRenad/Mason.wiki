@@ -54,5 +54,5 @@ To add a [radiology](https://github.com/isRenad/Mason/wiki/Glossary) request:
 
 <img width="700" alt="Add Radiology Page" src="https://github.com/isRenad/Mason/assets/143922952/7b2eda11-9db8-4c53-98f4-605ebc7f7027">
 
-* **5.**  _**[ ]**_ **–** click the box of the wanted [radiology](https://github.com/isRenad/Mason/wiki/Glossary) from the list, the selected [radiology](https://github.com/isRenad/Mason/wiki/Glossary) box looks as shown [x]. 
+* **5.**  _**- [ ]**_ **–** click the box of the wanted [radiology](https://github.com/isRenad/Mason/wiki/Glossary) from the list, the selected [radiology](https://github.com/isRenad/Mason/wiki/Glossary) box looks as shown - [x]. 
 * **6.**  _**Add [Radiology](https://github.com/isRenad/Mason/wiki/Glossary)**_ **–** Click add [radiology](https://github.com/isRenad/Mason/wiki/Glossary), then the selected [radiology](https://github.com/isRenad/Mason/wiki/Glossary) will be added.
