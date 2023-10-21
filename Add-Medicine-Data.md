@@ -4,7 +4,7 @@ As a pharmacist using Mason, you can admit requested medication data to a patien
 
 **Prerequisites**
 
-* Active account on Mason.
+* Active account on Mason App.
 * Valid [PNID](https://github.com/isRenad/Mason/wiki/Glossary). 
 
 **Steps**  
