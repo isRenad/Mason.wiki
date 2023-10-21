@@ -4,12 +4,12 @@ As a doctor using Mason, you can view patient’s medical data records. This pro
 
 **Prerequisites**
 
-* Active account on Mason.
+* Active account on Mason App.
 * Valid [PNID](https://github.com/isRenad/Mason/wiki/Glossary).
 
 **Steps**  
 
-1. Open Mason Software.
+1. Open Mason App.
 1. Login to your account. [see how](healthcare-provider-login)
 1. Enter the [patient's PNID](https://github.com/isRenad/Mason/wiki/Glossary) in the search bar.
 1. Press key _**Enter**_ or click on **[ 🔍 ]** icon.
