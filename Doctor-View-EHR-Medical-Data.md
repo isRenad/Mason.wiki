@@ -16,12 +16,12 @@ As a doctor using Mason, you can view patient’s medical data records. This pro
    * If a _**patient not found**_ message appears, the PNID is invalid. [see more](Error-Codes)
 1. From the left sidebar, click _**View Medical Data**_.
 1. Select the medical data type from the list.
-   * To access a patient's diagnostic information, click _**[Diagnose](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To access a patient's [diagnostic](https://github.com/isRenad/Mason/wiki/Glossary) information, click _**[Diagnose](https://github.com/isRenad/Mason/wiki/Glossary)**_.
    * To view the history of your appointments with the patient, click _**[Observation](https://github.com/isRenad/Mason/wiki/Glossary)**_. 
    * To look at the medication prescription record of the patient, click _**Medicine**_.
-   * To view the patient's vital signs, click _**[Vital Signs](https://github.com/isRenad/Mason/wiki/Glossary)**_.
-   * To access radiological images and reports related to the patient medical condition, click _**[Radiology](https://github.com/isRenad/Mason/wiki/Glossary)**_.
-   * To view the results and history of the patient's laboratory tests, click _**[Laboratory Test](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To view the patient's [vital signs](https://github.com/isRenad/Mason/wiki/Glossary), click _**[Vital Signs](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To access [radiological](https://github.com/isRenad/Mason/wiki/Glossary) images and reports related to the patient medical condition, click _**[Radiology](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To view the results and history of the patient's [laboratory tests](https://github.com/isRenad/Mason/wiki/Glossary), click _**[Laboratory Test](https://github.com/isRenad/Mason/wiki/Glossary)**_.
    
 **Result**  
 
