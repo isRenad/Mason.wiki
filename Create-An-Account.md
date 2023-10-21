@@ -1,6 +1,6 @@
 **Summary**  
 
-First-time patient users of Mason can create an account by following the steps below. This creates an EHR for each user to access their medical data across Saudi hospitals.
+First-time patient users of Mason can create an account by following the steps below. This creates an [EHR](Glossary) for each user to access their medical data across Saudi hospitals.
 
 **prerequisites**
 
@@ -21,10 +21,10 @@ First-time patient users of Mason can create an account by following the steps b
 1. Click _**Create account**_ button.
 1. Fill in your personal information.
    * Under [_**National ID Number**_](Glossary) section, enter your national ID number.
-   * Under the _**Birth Date**_ section, enter your birth date.
+   * Under the _**Birth Date**_ section, select your birth date.
    * Under the _**Email**_ section, enter your email address.
    * Under the _**Phone Number**_ section, enter your phone number.
-   * Under the _**Password**_ section, create a strong and secure password for your account then confirm it.
+   * Under the _**Password**_ section, create a strong and secure password for your account.
    * Under the _**Blood Type**_ section, click _**Choose option**_ or **[ ᐁ ]** icon then select a type from the list.
    * Under the _**Religion**_ section, click **[ ᐁ ]** icon then select a religion from the list.
    * Under the _**Address**_ section, enter your residential address.
@@ -33,14 +33,14 @@ First-time patient users of Mason can create an account by following the steps b
 
 **Result**
 
-A patient account at Mason with an associated EHR is created. 
+A patient account at Mason with an associated EHR is created and the patient _**Home**_ page is displayed on the screen.
 
 
 
 **Example**
 
 
-1) You can see the video below for a clear audio-visual tutorial example.
+1) You can see the video below for a clear audio-visual tutorial.
 
 <div align="left">
 <a href="<div align="left">
@@ -52,6 +52,7 @@ style="width:100%;">
 
 ***
 
-2) You can follow the visual example.
+2) You can also follow the visual example.
+
 
 
