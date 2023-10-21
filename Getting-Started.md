@@ -16,12 +16,13 @@
 
 **Example**
 
-![fe1c19924b73cc53697961deee60d585.png](https://imgtr.ee/images/2023/10/11/fe1c19924b73cc53697961deee60d585.png)
+<img width="629" alt="Screenshot 2023-10-21 081200" src="https://github.com/isRenad/Mason/assets/120422571/edbaf54a-7b35-409e-8ddf-1171cb47a837">
+
 
 
 ***
 
-
+> 
 
 
 * **A. Home** **–** View Patient’s Information (PIND, Name, Gender, Birth Date, Blood Type, Address, Phone, Religion) 
