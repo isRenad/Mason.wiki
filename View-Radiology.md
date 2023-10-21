@@ -22,3 +22,10 @@ As a radiologist using Mason, you can retrieve the patient's radiology data to v
 The patient's radiology result is displayed on the screen.
 
 **Example**
+
+To view the radiology data of a patient:
+
+<img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
+
+
+<img width="700" alt="View Radiology" src="https://github.com/isRenad/Mason/assets/143922952/c922a008-ff2a-4496-b8b5-87c4906551bc">
