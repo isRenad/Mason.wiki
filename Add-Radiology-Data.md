@@ -28,3 +28,10 @@ As a radiologist using Mason, you can add radiology data to a patient's EHR by f
 The patient's radiology data is added to their EHR.
 
 **Example**
+
+To radiology data to radiology requests:
+
+<img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
+
+
+<img width="700" alt="Add Radiology" src="https://github.com/isRenad/Mason/assets/143922952/26cc518e-87c2-454d-a3ee-99b16035552c">
