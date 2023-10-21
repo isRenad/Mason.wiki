@@ -30,7 +30,7 @@ The _**Search for Patient**_ page is displayed on the screen.
 
 <img width="700" alt="Healthcare Provider Log in" src="https://github.com/isRenad/Mason/assets/143922952/c64fb1eb-3b4f-4d3f-8b7b-8698209d65bc">
 
-* **2.**  _**Job ID**_ **–** write your job id in this section.
+* **2.**  _**Job ID**_ **–** write your job ID in this section.
 * **3.**  _**Password**_ **–** Enter your account password in this field.
 
 <img width="700" alt="Patient Search Page" src="https://github.com/isRenad/Mason/assets/143922952/2e0a2159-3162-46c0-ae26-b4dd6389060f">
