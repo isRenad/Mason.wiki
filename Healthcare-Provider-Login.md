@@ -9,7 +9,7 @@
 
 **Steps**  
 
-1. Open the Mason Application.
+1. Open the Mason App.
 1. From the _**Home**_ page, click _**Healthcare Provider Login**_.
 1. Under _**[Job ID](https://github.com/isRenad/Mason/wiki/Glossary)**_ section, enter your [Job ID](https://github.com/isRenad/Mason/wiki/Glossary) number.
 1. Under _**Password**_ section, enter your account's password.
