@@ -27,10 +27,10 @@ To log into your account at Mason:
 
 <img width="700" alt="Mason First Page" src="https://github.com/isRenad/Mason/assets/143922952/161e286a-6b5f-4020-9472-2e478b6dc7c5">
 
-1. From the _**Home**_ page, click _**Patient Login**_.
+* **1.**  From the _**Home**_ page, click _**Patient Login**_.
 
 <img width="700" alt="Patient Log in" src="https://github.com/isRenad/Mason/assets/143922952/a7a986f7-7b85-4d20-bbea-d79090da6a0b">
 
-2. Enter your [national ID number](Glossary)
-3. Enter your account's password
+*  **3.** [_**National ID Number**_](Glossary) **–** Enter your National ID Number.
+*  **7.** _**Password**_ **–** Write your account password in this field.
 4. Click _**Login**_
