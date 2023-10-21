@@ -33,3 +33,5 @@ To view the radiology data of a patient:
 
 
 <img width="700" alt="View Radiology" src="https://github.com/isRenad/Mason/assets/143922952/c922a008-ff2a-4496-b8b5-87c4906551bc">
+
+* **3.**  _**View Radiology Data**_ **–** Click on this button, the radiology data are displayed on the screen.
