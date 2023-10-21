@@ -1,5 +1,4 @@
-**Welcome to Mason's Error Codes  Guide. This resource is designed to provide valuable insights into common error codes that may occur while using the software. Each error code is explained in detail, along with guidance on diagnosing and resolving the encountered issues. This page is a go-to reference for errors in the software, ensuring a smooth and seamless experience with Mason. If encountering any issues or error codes not covered here, please don't hesitate to contact the support team for further assistance.**
-
+**Welcome to Mason's Error Codes  Guide. This resource is designed to provide valuable insights into common error codes that may occur while using the software. Each error code is explained in detail, along with guidance on diagnosing and resolving the encountered issues. This page is a go-to reference for errors in the software, ensuring a smooth and seamless experience with Mason. If encountering any issues or error codes not covered here, please don't hesitate to [contact the support](https://github.com/isRenad/Mason/wiki/Contact-Us) for further assistance.**
 
 ***
 
