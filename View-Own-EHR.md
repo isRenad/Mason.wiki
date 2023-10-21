@@ -13,11 +13,11 @@ As a patient user of Mason, you can view your medical data records by following 
    * If you are a first-time user then, click _**Create account**_. [see how](Create-An-Account)
 1. From the _**Patient Home**_ page left sidebar, click _**Patient [EHR](https://github.com/isRenad/Mason/wiki/Glossary)**_.
 1. From the _**[EHR](https://github.com/isRenad/Mason/wiki/Glossary) List**_, choose the medical data type to view.
-   * To access your diagnostic information, click _**[Diagnose](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To access your [diagnostic](https://github.com/isRenad/Mason/wiki/Glossary) information, click _**[Diagnose](https://github.com/isRenad/Mason/wiki/Glossary)**_.
    * To view the history of your appointments with doctors, click _**[Observation](https://github.com/isRenad/Mason/wiki/Glossary)**_. 
    * To look at your medication prescription records, click _**Medicine**_.
    * To access and view your recorded [vital signs](https://github.com/isRenad/Mason/wiki/Glossary), click _**[Vital Signs](https://github.com/isRenad/Mason/wiki/Glossary)**_ .
-   * To view the radiological images and reports related to your medical condition, click _**[Radiology](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To view the [radiological](https://github.com/isRenad/Mason/wiki/Glossary) images and reports related to your medical condition, click _**[Radiology](https://github.com/isRenad/Mason/wiki/Glossary)**_.
    * To view the results of all your [laboratory test](https://github.com/isRenad/Mason/wiki/Glossary) history, click _**[Laboratory Test](https://github.com/isRenad/Mason/wiki/Glossary)**_.
 
 **Result**  
