@@ -23,7 +23,7 @@ The _**patient's Home Page**_ is displayed on the screen.
 
 **Example**
 
-To log in to your account at Mason:
+To log into your account at Mason:
 
 <img width="700" alt="Mason First Page" src="https://github.com/isRenad/Mason/assets/143922952/161e286a-6b5f-4020-9472-2e478b6dc7c5">
 
