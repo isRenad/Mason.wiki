@@ -33,3 +33,5 @@ To view the medication data history of a patient:
 
 
 <img width="700" alt="View medicine data" src="https://github.com/isRenad/Mason/assets/143922952/06ca7868-ef1a-4f2c-9afc-ca3a66456efc">
+
+* **3.**  _**View Medicine**_ **–** Click on this button, all the medicine data will be displayed on the screen.
