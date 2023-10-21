@@ -33,4 +33,4 @@ To log into your account at Mason:
 
 *  **2.** [_**National ID Number**_](Glossary) **–** Enter your National ID Number.
 *  **3.** _**Password**_ **–** Write your account password in this field.
-*  **4.** _**Login**_ **–** click login bottun.
+*  **4.** _**Login**_ **–** lick login bottun.
