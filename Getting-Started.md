@@ -2,7 +2,7 @@
 
 **Summary**
 
-Mason is a Saudi healthcare App that employs blockchain for secure medical data sharing between hospitals, enhancing secure data exchanges between patients and [healthcare providers](Glossary).
+Mason is a Saudi healthcare software that employs blockchain for secure medical data sharing between hospitals, enhancing secure data exchanges between patients and [healthcare providers](Glossary).
 
 **Detailed Overview:**
 
@@ -20,8 +20,8 @@ Mason is a Saudi healthcare App that employs blockchain for secure medical data 
 > 
 
 
-* **A. Home** **–** View Patient’s Information (PIND, Name, Gender, Birth Date, Blood Type, Address, Phone, Religion) 
-* **B. Patient EHR –** View Patient EHR Information (Diagnosis, Observation, Medicine, Vital signs, Radiology, Laboratory test results)
+* **A. Home** **–** View Patient’s Information ([PIND](https://github.com/isRenad/Mason/wiki/Glossary), Name, Gender, Birth Date, [Blood Type](https://github.com/isRenad/Mason/wiki/Glossary), Address, Phone, Religion) 
+* **B. Patient EHR –** View Patient [EHR](https://github.com/isRenad/Mason/wiki/Glossary) Information ([Diagnosis](https://github.com/isRenad/Mason/wiki/Glossary), [Observation](https://github.com/isRenad/Mason/wiki/Glossary), Medicine, [Vital signs](https://github.com/isRenad/Mason/wiki/Glossary), [Radiology](https://github.com/isRenad/Mason/wiki/Glossary), [Laboratory test results](https://github.com/isRenad/Mason/wiki/Glossary))
 * **C. My Account –** Access Account Settings and Personal Information 
 * **D. Research Participation -** Actively contribute to Mason project's research initiative.
 * **E. Log Out –** Log out of the account
