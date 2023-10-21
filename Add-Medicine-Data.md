@@ -35,3 +35,5 @@ To admit and add medicine data to a patient's EHR:
 
 
 <img width="700" alt="Add medicine page" src="https://github.com/isRenad/Mason/assets/143922952/9bb03dd2-ab75-4c03-bc84-de9ee1a18e7d">
+
+* **3.**  _**Add medicine**_ **–** Click on this button, on the screen check the box of the wanted medicine from the list, the selected box looks as shown **&#9745;** . 
