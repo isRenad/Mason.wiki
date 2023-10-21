@@ -16,12 +16,12 @@ As a doctor using Mason, you can add various medical data types to your patients
    * If a _**patient not found**_ message appears, the [PNID](https://github.com/isRenad/Mason/wiki/Glossary) is invalid. [see more](Error-Codes)
 1. From the left sidebar, click _**Add Medical Data**_.
 1. Select the medical data type from the list. 
-   * To add [diagnostic](https://github.com/isRenad/Mason/wiki/Glossary) information to the patient's [EHR](https://github.com/isRenad/Mason/wiki/Glossary), click _**[Diagnose](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To add diagnostic information to the patient's [EHR](https://github.com/isRenad/Mason/wiki/Glossary), click _**[Diagnose](https://github.com/isRenad/Mason/wiki/Glossary)**_.
    * To add your appointment information with the patient, click _**[Observation](https://github.com/isRenad/Mason/wiki/Glossary)**_. 
    * To request prescribing a medicine to the patient, click _**Medicine**_.
-   * To request adding the patient's [vital signs](https://github.com/isRenad/Mason/wiki/Glossary), click _**[Vital Signs](https://github.com/isRenad/Mason/wiki/Glossary)**_.
-   * To request uploading [radiological](https://github.com/isRenad/Mason/wiki/Glossary) images and reports related to the patient medical condition, click _**[Radiology](https://github.com/isRenad/Mason/wiki/Glossary)**_.
-   * To request adding the results of the patient's [laboratory tests](https://github.com/isRenad/Mason/wiki/Glossary), click _**[Laboratory Test](https://github.com/isRenad/Mason/wiki/Glossary)**_. 
+   * To request adding the patient's vital signs, click _**[Vital Signs](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To request uploading radiological images and reports related to the patient medical condition, click _**[Radiology](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To request adding the results of the patient's laboratory tests, click _**[Laboratory Test](https://github.com/isRenad/Mason/wiki/Glossary)**_. 
 1. Fill in the medical data.
 
 You can also look at the below infographic for a clearer understanding of the steps needed to perform the actions.
@@ -53,5 +53,5 @@ To add a [radiology](https://github.com/isRenad/Mason/wiki/Glossary) request:
 
 <img width="700" alt="Add Radiology Page" src="https://github.com/isRenad/Mason/assets/143922952/7b2eda11-9db8-4c53-98f4-605ebc7f7027">
 
-* **5.**  **&#9744;** **–** click the box of the wanted [radiology](https://github.com/isRenad/Mason/wiki/Glossary) from the list, the selected [radiology](https://github.com/isRenad/Mason/wiki/Glossary) box looks as shown **&#9745;** . 
-* **6.**  _**Add [Radiology](https://github.com/isRenad/Mason/wiki/Glossary)**_ **–** Click add [radiology](https://github.com/isRenad/Mason/wiki/Glossary), then the selected [radiology](https://github.com/isRenad/Mason/wiki/Glossary) will be added.
+* **5.**  **&#9744;** **–** click the box of the wanted radiology from the list, the selected [radiology](https://github.com/isRenad/Mason/wiki/Glossary) box looks as shown **&#9745;** . 
+* **6.**  _**Add [Radiology](https://github.com/isRenad/Mason/wiki/Glossary)**_ **–** Click add radiology, then the selected radiology will be added.
