@@ -56,11 +56,11 @@ style="width:100%;">
 
 <img width="700" alt="Mason First Page" src="https://github.com/isRenad/Mason/assets/143922952/161e286a-6b5f-4020-9472-2e478b6dc7c5">
 
-* **1.**  From the _**Home**_ page, click _**Patient Login**_.
+* **1.**  _**Patient Login**_ **–** From the Home page, click patient login.
 
 <img width="700" alt="Patient Login Page" src="https://github.com/isRenad/Mason/assets/143922952/0ec198ad-d861-4e9a-8dcd-2479f892ef5a">
 
-* **2.**  Click _**Create account**_ button.
+* **2.** _**Create account**_ **–** Click Create account button.
 
 <img width="700" alt="Patient Create an Account (EHR)" src="https://github.com/isRenad/Mason/assets/143922952/ee4a3c7a-7678-4146-abbe-5af85ffe81f4">
 
