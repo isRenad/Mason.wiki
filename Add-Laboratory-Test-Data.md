@@ -28,6 +28,8 @@ The patient's laboratory test data is added to their EHR.
 
 To add laboratory test results to laboratory requests:
 
+<img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
+
 <img width="700" alt=" laboratory specialist homepage" src="https://github.com/isRenad/Mason/assets/143922952/52c79a1d-f39c-4b08-9c1e-3f52a675b72d">
 
 <img width="700" alt="add laboratory test" src="https://github.com/isRenad/Mason/assets/143922952/76626b0b-2870-4dee-8261-0e5e28029db8">
