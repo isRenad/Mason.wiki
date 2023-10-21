@@ -21,3 +21,14 @@ As a laboratory specialist using Mason, you can retrieve the patients' laborator
 The patient's laboratory test history is displayed on the screen.
 
 **Example**
+
+To view the laboratory test result of a patient:
+
+<img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
+
+
+<img width="700" alt=" Laboratory specialist interface" src="https://github.com/isRenad/Mason/assets/143922952/b3a7f04a-1533-4884-99e1-d2dcc5fbde6c">
+
+<img width="700" alt="Vies laboratory results" src="https://github.com/isRenad/Mason/assets/143922952/91c2482e-aa5f-4f10-a287-9b018ba21b7f">
+
+<img width="700" alt="Detailed view of laboratory test results" src="https://github.com/isRenad/Mason/assets/143922952/45e0596b-24e5-45b3-8bc8-4831d379423e">
