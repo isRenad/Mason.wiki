@@ -10,7 +10,7 @@ As a patient user of Mason, you can view your medical data records by following 
 
 1. Open Mason Software on your device.
 1. Login to your account. [see how](patient-login)
-   * If you are a first-time user then, create an account. [see how](Create-Account)
+   * If you are a first-time user then, create an account. [see how](Create-An-Account)
 1. click:
    * _**Diagnose**_ to access and view your diagnostic information.
    * _**Observation**_ to view the history of your appointments with doctors. 
