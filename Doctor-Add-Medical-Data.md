@@ -27,7 +27,8 @@ As a doctor using Mason, you can add various medical data types to your patients
 
 You can also look at the below infographic for a clearer understanding of the steps needed to perform the actions.
 
-![Doctor add medical data steps](https://github.com/isRenad/Mason/assets/143922952/73c232d8-7f6b-4800-9e7a-46c1f006b1a1)
+<img width="250" img height="500" alt="Doctor add medical data steps" src="https://github.com/isRenad/Mason/assets/143922952/73c232d8-7f6b-4800-9e7a-46c1f006b1a1">
+
 
 **Result**  
 
