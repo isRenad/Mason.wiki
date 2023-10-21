@@ -16,7 +16,7 @@ First-time patient users of Mason can create an account by following the steps b
 
 **Steps**
 
-1. Open the Mason software on your device.
+1. Open the Mason App on your device.
 1. From the _**Home**_ page, click _**Patient Login**_.
 1. Click _**Create account**_ button.
 1. Fill in your personal information.
