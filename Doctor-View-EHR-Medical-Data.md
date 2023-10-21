@@ -38,6 +38,8 @@ To view the medication history related to a patient:
 
 <img width="700" alt="Doctor Home Page" src="https://github.com/isRenad/Mason/assets/143922952/98eb4d9f-cf7d-4ad4-b089-cb3a6bc3525d">
 
-* **3.**  _**View Medical Data**_ **–** click on this bottun.
+* **3.**  _**View Medical Data**_ **–** Click on this button.
 
 <img width="700" alt="Patient Medication Data Page" src="https://github.com/isRenad/Mason/assets/143922952/a171d334-a80e-4a6c-989b-35056277000e">
+
+* **3.**  _**Medicine**_ **–** To view medicine data, click this button.
