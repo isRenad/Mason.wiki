@@ -25,3 +25,11 @@ As a laboratory specialist using Mason, you can add patients' laboratory test da
 The patient's laboratory test data is added to their EHR.
 
 **Example**
+
+To add laboratory test results to laboratory requests:
+
+<img width="700" alt=" laboratory specialist homepage" src="https://github.com/isRenad/Mason/assets/143922952/52c79a1d-f39c-4b08-9c1e-3f52a675b72d">
+
+<img width="700" alt="add laboratory test" src="https://github.com/isRenad/Mason/assets/143922952/76626b0b-2870-4dee-8261-0e5e28029db8">
+
+<img width="700" alt="Detailed view of add laboratory test" src="https://github.com/isRenad/Mason/assets/143922952/eb10175f-79c1-4604-afd4-5d52c57a5f05">
