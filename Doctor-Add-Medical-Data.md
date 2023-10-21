@@ -1,18 +1,18 @@
 **Summary**  
 
-As a doctor using Mason, you can add various medical data types to your patients' EHR. This Makes it easy to access for later use. 
+As a doctor using Mason, you can add various medical data types to your patients' [EHR](https://github.com/isRenad/Mason/wiki/Glossary). This Makes it easy to access for later use. 
 
 **Prerequisites**
 
 * Active account on Mason.
-* Valid PNID.
+* Valid [PNID](https://github.com/isRenad/Mason/wiki/Glossary).
 * Medical data to be added
 
 **Steps**  
 
 1. Open Mason Software.
 1. Login to your account. [see how](healthcare-provider-login)
-1. Enter the PNID in the search bar.
+1. Enter the [PNID](https://github.com/isRenad/Mason/wiki/Glossary) in the search bar.
 1. Press _**Enter**_ key or click on **[ 🔍 ]** icon.
    * If a _**patient not found**_ message appears, the PNID is invalid. [see more](Error-Codes)
 1. From the left sidebar, click _**Add Medical Data**_.
