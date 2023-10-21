@@ -28,3 +28,5 @@ As a doctor using Mason, you can view patient’s medical data records. This pro
 The patient's medical data record is displayed on the screen.
 
 **Example**
+
+To view your 
