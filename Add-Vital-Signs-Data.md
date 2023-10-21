@@ -24,11 +24,11 @@ As a Nurse using Mason, you can add patients' [vital signs](https://github.com/i
 
 **Result**  
 
-The patient's vital signs data is added to their EHR.
+The patient's vital signs data is added to their [EHR](https://github.com/isRenad/Mason/wiki/Glossary).
 
 **Example**
 
-To add the vital signs of a patient to their EHR:
+To add the vital signs of a patient to their [EHR](https://github.com/isRenad/Mason/wiki/Glossary):
 
 <img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
 
@@ -38,7 +38,7 @@ To add the vital signs of a patient to their EHR:
 
 <img width="700" alt="Patient Add Vital Signs Page" src="https://github.com/isRenad/Mason/assets/143922952/c7e5a3a5-a089-450b-b588-9c2ce02f64bb">
 
-* **3.**  _**Add Vital Signs**_ **–** Click on this button.
+* **3.**  _**Add [Vital Signs](https://github.com/isRenad/Mason/wiki/Glossary)**_ **–** Click on this button.
 * **4.**  _**Length**_ **–** write here the patient's length in cm.
 * **5.**  _**Weighet**_ **–** write here the patient's weighet in kg.
 * **6.**  _**Blood Pressure**_ **–** write here the patient's blood pressure reading in mmHg.
