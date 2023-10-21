@@ -30,3 +30,7 @@ The patient's vital signs data is added to their EHR.
 
 To add the vital signs of a patient to their EHR:
 
+<img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
+
+
+<img width="700" alt="Patient Add Vital Signs Page" src="https://github.com/isRenad/Mason/assets/143922952/c7e5a3a5-a089-450b-b588-9c2ce02f64bb">
