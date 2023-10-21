@@ -25,11 +25,11 @@ As a radiologist using Mason, you can add [radiology data](https://github.com/is
 
 **Result**  
 
-The patient's radiology data is added to their EHR.
+The patient's [radiology data](https://github.com/isRenad/Mason/wiki/Glossary) is added to their EHR.
 
 **Example**
 
-To radiology data to radiology requests:
+To radiology data to [radiology requests](https://github.com/isRenad/Mason/wiki/Glossary):
 
 <img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
 
@@ -41,4 +41,4 @@ To radiology data to radiology requests:
 <img width="700" alt="Add Radiology" src="https://github.com/isRenad/Mason/assets/143922952/26cc518e-87c2-454d-a3ee-99b16035552c">
 
 * **3.**  _**Add Radiology Data**_ **–** Click on this button.
-* **4.**  _**State**_ **–** In this field, select **accepted** if the radiology is accepted, select **reject** if the radiology is rejected, the selected box looks as shown **&#9745;** . 
+* **4.**  _**State**_ **–** In this field, select **accepted** if the radiology is accepted, select **reject** if the radiology is rejected, the selected box looks as shown **&#9745;**. Under the _**Result**_ section, type in the result of radiology. Then click _**Add**_.
