@@ -42,3 +42,11 @@
 - Ensure that you have the necessary permissions to view or edit specific patient records.
 - Verify that you're using the correct [patient national ID.](https://github.com/isRenad/Mason/wiki/Glossary).
 - Contact [Support ](https://github.com/isRenad/Mason/wiki/Contact-Us)if you are still unable to access patient records.
+
+***
+
+
+**ISSUE:** Features or Buttons Not Working
+* If certain features or buttons in Mason become unresponsive, try refreshing the page.
+* Ensure your browser and operating system are up-to-date.
+* If unresponsiveness continues, contact [Support ](https://github.com/isRenad/Mason/wiki/Contact-Us) to investigate the issue.
