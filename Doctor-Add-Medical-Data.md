@@ -25,6 +25,10 @@ As a doctor using Mason, you can add various medical data types to your patients
    * To request adding the results of the patient's laboratory tests, click _**Laboratory Test**_. 
 1. Fill in the medical data.
 
+You can also look at the below infographic for a clearer understanding of the steps needed to perform the actions.
+
+![Doctor add medical data steps](https://github.com/isRenad/Mason/assets/143922952/73c232d8-7f6b-4800-9e7a-46c1f006b1a1)
+
 **Result**  
 
 New medical data is added to the patient's EHR.
