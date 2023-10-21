@@ -9,7 +9,7 @@ Patients can access their accounts at Mason by following the steps below.
 
 **Steps**  
 
-1. Open the Mason Application.
+1. Open Mason App.
 1. From the _**Home**_ page, click _**Patient Login**_.
 1. Under _**[National ID Number](https://github.com/isRenad/Mason/wiki/Glossary)**_ section, enter your [national ID number](https://github.com/isRenad/Mason/wiki/Glossary).
 1. Under the _**Password**_ section, enter your account's password.
