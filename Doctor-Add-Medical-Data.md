@@ -45,8 +45,11 @@ To add a [radiology](https://github.com/isRenad/Mason/wiki/Glossary) request:
 
 <img width="700" alt="Doctor Home Page" src="https://github.com/isRenad/Mason/assets/143922952/98eb4d9f-cf7d-4ad4-b089-cb3a6bc3525d">
 
+* **3.**  _**View Medical Data**_ **–** Click on this button.
 
 <img width="700" alt="Add Radiology page" src="https://github.com/isRenad/Mason/assets/143922952/45bcd35a-a431-4961-a27b-5ee31a0afe3d">
+
+* **3.**  _**[Radiology](https://github.com/isRenad/Mason/wiki/Glossary)**_ **–** Choose this button from the medical data type list to view [radiology](https://github.com/isRenad/Mason/wiki/Glossary).
 
 
 <img width="700" alt="Add Radiology Page" src="https://github.com/isRenad/Mason/assets/143922952/7b2eda11-9db8-4c53-98f4-605ebc7f7027">
