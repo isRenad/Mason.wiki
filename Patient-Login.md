@@ -4,7 +4,7 @@ Patients can access their accounts at Mason by following the steps below.
 
 **Prerequisites**
 
-* National ID number.
+* [National ID](Glossary) number.
 * Password.
 
 **Steps**  
@@ -22,3 +22,6 @@ Patients can access their accounts at Mason by following the steps below.
 The _**patient's Home Page**_ is displayed on the screen.
 
 **Example**
+
+To log in to your account at Mason:
+
