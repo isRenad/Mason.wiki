@@ -5,21 +5,21 @@ As a doctor using Mason, you can view patient’s medical data records. This pro
 **Prerequisites**
 
 * Active account on Mason.
-* Valid PNID.
+* Valid [PNID](https://github.com/isRenad/Mason/wiki/Glossary).
 
 **Steps**  
 
 1. Open Mason Software.
 1. Login to your account. [see how](healthcare-provider-login)
-1. Enter the patient's PNID in the search bar.
+1. Enter the [patient's PNID](https://github.com/isRenad/Mason/wiki/Glossary) in the search bar.
 1. Press key _**Enter**_ or click on **[ 🔍 ]** icon.
    * If a _**patient not found**_ message appears, the PNID is invalid. [see more](Error-Codes)
 1. From the left sidebar, click _**View Medical Data**_.
 1. Select the medical data type from the list.
-   * To access a patient's diagnostic information, click _**Diagnose**_.
-   * To view the history of your appointments with the patient, click _**Observation**_. 
+   * To access a patient's diagnostic information, click _**[Diagnose](https://github.com/isRenad/Mason/wiki/Glossary)**_.
+   * To view the history of your appointments with the patient, click _**[Observation](https://github.com/isRenad/Mason/wiki/Glossary)**_. 
    * To look at the medication prescription record of the patient, click _**Medicine**_.
-   * To view the patient's vital signs, click _**Vital Signs**_.
+   * To view the patient's vital signs, click _**[Vital Signs](https://github.com/isRenad/Mason/wiki/Glossary)**_.
    * To access radiological images and reports related to the patient medical condition, click _**Radiology**_.
    * To view the results and history of the patient's laboratory tests, click _**Laboratory Test**_.
    
@@ -42,4 +42,4 @@ To view the medication history related to a patient:
 
 <img width="700" alt="Patient Medication Data Page" src="https://github.com/isRenad/Mason/assets/143922952/a171d334-a80e-4a6c-989b-35056277000e">
 
-* **4.**  _**Medicine**_ **–** To view medicine data, click this button.
+* **4.**  _**Medicine**_ **–** Click this button, the medicine data details appear on the screan.
