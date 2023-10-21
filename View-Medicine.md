@@ -22,3 +22,10 @@ As a pharmacist using Mason, you can view a patient's medication data history fr
 The patient's medication data is displayed on the screen.
 
 **Example**
+
+To view the medication data history of a patient:
+
+<img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
+
+
+<img width="700" alt="View medicine data" src="https://github.com/isRenad/Mason/assets/143922952/06ca7868-ef1a-4f2c-9afc-ca3a66456efc">
