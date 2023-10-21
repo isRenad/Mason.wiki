@@ -4,13 +4,13 @@ As a Nurse using Mason, you can add patients' [vital signs](https://github.com/i
 
 **Prerequisites**
 
-* Active account on Mason.
+* Active account on Mason App.
 * Valid [PNID](https://github.com/isRenad/Mason/wiki/Glossary).
 * The [vital signs](Glossary) data 
 
 **Steps**  
 
-1. Open Mason Software.
+1. Open Mason App.
 1. Login to your account. [see how](healthcare-provider-login)
 1. Enter the [PNID](https://github.com/isRenad/Mason/wiki/Glossary) in the search bar.
 1. Press _**Enter**_ key or click on **[ 🔍 ]** icon.
