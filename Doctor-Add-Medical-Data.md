@@ -33,6 +33,12 @@ New medical data is added to the patient's EHR.
 
 To add a radiology request:
 
+<img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
+
+
+<img width="700" alt="Doctor Home Page" src="https://github.com/isRenad/Mason/assets/143922952/98eb4d9f-cf7d-4ad4-b089-cb3a6bc3525d">
+
+
 <img width="700" alt="Add Radiology page" src="https://github.com/isRenad/Mason/assets/143922952/45bcd35a-a431-4961-a27b-5ee31a0afe3d">
 
 
