@@ -19,7 +19,7 @@
 
 **ISSUE:** Patient Records Not Displaying
 - Ensure that you have the necessary permissions to view or edit specific patient records.
-- Verify that you're using the correct patient national ID.
+- Verify that you're using the correct [patient national ID.](https://github.com/isRenad/Mason/wiki/Glossary)
 - Contact [Support ](https://github.com/isRenad/Mason/wiki/Contact-Us)if you are still unable to access patient records.
 
 
@@ -27,7 +27,7 @@
 ***
 
 **ISSUE:** Unable Search for a Patient
-- Make sure you're entering the correct patient national ID.
+- Make sure you're entering the correct [patient national ID.](https://github.com/isRenad/Mason/wiki/Glossary)
 - If you receive an error message, confirm the accuracy of the ID and try again.
 - Reach out to [Support ](https://github.com/isRenad/Mason/wiki/Contact-Us) if the problem continues
 
@@ -40,5 +40,5 @@
 ***
 **ISSUE:** Patient Records Not Displaying
 - Ensure that you have the necessary permissions to view or edit specific patient records.
-- Verify that you're using the correct patient national ID.
+- Verify that you're using the correct [patient national ID.](https://github.com/isRenad/Mason/wiki/Glossary).
 - Contact [Support ](https://github.com/isRenad/Mason/wiki/Contact-Us)if you are still unable to access patient records.
