@@ -24,3 +24,9 @@ As a pharmacist using Mason, you can admit requested medication data to a patien
 The medication data is added to the patient's EHR.
 
 **Example**
+
+To admit and add medicine data to a patient's EHR:
+
+<img width="700" alt="Search Patient Page" src="https://github.com/isRenad/Mason/assets/143922952/527b9bab-89d9-4c82-9ad6-69b1b2875639">
+
+<img width="700" alt="Add medicine page" src="https://github.com/isRenad/Mason/assets/143922952/9bb03dd2-ab75-4c03-bc84-de9ee1a18e7d">
