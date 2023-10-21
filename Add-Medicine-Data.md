@@ -1,28 +1,26 @@
 **Summary**  
 
-As a radiologist using Mason, you can add medication data to a patient's EHR. This helps with easy access for later use.
+As a pharmacist using Mason, you can admit requested medication data to a patient's EHR by following the steps below. This helps with easy access for later use.
 
 **Prerequisites**
 
 * Active account on Mason.
 * Valid PNID. 
-* Medicine data
 
 **Steps**  
 
 1. Open Mason Software.
-1. From _**Home**_ page, click _**healthcare provider login**_.
-1. Fill in your login information (email and password).
-1. click on _**Login**_.
-   * If you do not have an account, click **Create an Account**.
-1. Enter the patient's PNID in the search bar.
-1. Click on _**Search**_.
-   * If _**patient's EHR**_ page is not loaded, the PNID is invalid.
-1. From the left sidebar menu, click _**Add Medicine Data**_.
-1. Fill in data.
+1. Login to your account. [see how](healthcare-provider-login)
+1. Enter the PNID in the search bar.
+1. Press _**Enter**_ key or click on **[ 🔍 ]** icon.
+   * If a _**patient not found**_ message appears, the PNID is invalid. [see more](Error-Codes)
+1. From the left sidebar, click _**Add Medicine Data**_.
+1. From the _**Requested Medicine**_ page, choose the wanted medicine request to accept.
+1. Click _**Admit medication**_.
+
 
 **Result**  
 
-The medication data is added and saved in the system.
+The medication data is added to the patient's EHR.
 
 **Example**
