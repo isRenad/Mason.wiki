@@ -8,7 +8,8 @@ Mason is a Saudi healthcare software that employs blockchain for secure medical 
 
 **Detailed Overview:**
 
-<img width="553" alt="overview" src="https://github.com/isRenad/Mason/assets/120422571/b3da654c-684e-4b0b-9e1c-15ec122cd800">
+<img width="600" alt="Mason Is infographic" src="https://github.com/isRenad/Mason/assets/143922952/795b6d00-2073-46f4-9598-017bc04452d0">
+
 
 
 
