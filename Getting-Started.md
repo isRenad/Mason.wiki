@@ -2,7 +2,7 @@
 
 **Summary**
 
-Mason is a Saudi healthcare software that employs blockchain for secure medical data sharing between hospitals, enhancing secure data exchanges between patients and [healthcare providers](Glossary).
+Mason is a Saudi healthcare App that employs blockchain for secure medical data sharing between hospitals, enhancing secure data exchanges between patients and [healthcare providers](Glossary).
 
 **Detailed Overview:**
 
